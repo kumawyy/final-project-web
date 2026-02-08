@@ -1,0 +1,27 @@
+
+:root{
+  --bg:#f8f9fa;
+  --card:#fff;
+  --text:#212529;
+}
+body.dark{
+  --bg:#0f1720;
+  --card:#0b1520;
+  --text:#e6eef8;
+  background:#071021;
+  color:var(--text);
+}
+#liveToast .toast-body {
+  color: black;
+}
+body{ background:var(--bg); color:var(--text); }
+
+.hero{ background: linear-gradient(90deg, rgba(0,123,255,0.06), rgba(255,255,255,0.02)); padding:2rem; }
+
+.card-product{ transition: transform .18s ease, box-shadow .18s ease; }
+.card-product:hover{ transform: translateY(-6px); box-shadow: 0 8px 20px rgba(0,0,0,0.08); }
+.price{ font-weight:700; }
+.small-muted{ font-size:.85rem; color: #6c757d; }
+.badge-price{ background:linear-gradient(90deg,#ff8a00,#ff3d00); color:white; }
+.footer{ font-size:.9rem; }
+img.lazy{min-height:150px; object-fit:contain;}

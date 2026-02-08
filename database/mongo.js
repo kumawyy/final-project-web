@@ -12,8 +12,10 @@ async function connectDB() {
   const client = new MongoClient(process.env.MONGO_URI);
   await client.connect();
 
+  const dbName = process.env.DB_NAME || 'sneaker_shop';
+  db = client.db(dbName);
+
   console.log('MongoDB connected');
-  db = client.db('sneaker_shop');
   return db;
 }
 
