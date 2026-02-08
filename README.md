@@ -1,5 +1,3 @@
----
-
 ```md
 # SneakerShop – Final Project (Production Web Application)
 
